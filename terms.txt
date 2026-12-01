@@ -1,14 +1,13 @@
 Terms and Conditions for FinnPeace
 
 Effective Date: November 4, 2026
-Last Updated: November 23, 2026
+Last Updated: December 1, 2026
 
 These Terms and Conditions ("Terms") form a legally binding agreement between you ("User" or "you") and Sqiara Oy ("Developer," "we," "us," or "our"), governing your access to and use of the mobile application FinnPeace (the "Application") and any related media channels, marketing materials, or content streams.
 By downloading, installing, or accessing FinnPeace, you explicitly agree to be bound by these Terms. If you do not agree with any part of these Terms, you are strictly prohibited from using the Application.
 
 1. Age Eligibility & Account Security
-This Application is intended solely for users who meet the minimum legal age required to consent to digital data processing under the local laws of their country of residence (e.g., 13 years of age in Finland and the United States, or up to 16 years of age in certain European Union nations).
-By downloading, accessing, or using this Application, you represent and warrant that you meet these age requirements. If you are under the legal age of digital consent in your jurisdiction, you are strictly prohibited from using this Application. Anonymous account creation is prohibited; mandatory authentication is required to access our gamified progression features.
+This Application is intended solely for users who are at least sixteen (16) years of age (or the minimum legal age required to consent to digital data processing in your country of residence, if higher). By downloading, accessing, or using this Application, you represent and warrant that you meet these age requirements. If you are under sixteen (16) years of age, you are strictly prohibited from downloading, accessing, or using this Application. Users between sixteen (16) and seventeen (17) years of age may only make paid purchases with the explicit consent of a parent or legal guardian, and any advertisements displayed to users under eighteen (18) are served strictly in non-personalized, contextual formats. Anonymous account creation is prohibited; mandatory authentication is required to access our gamified progression features.
 
 2. Medical and Mental Health Disclaimer
 No Medical Advice Provided
